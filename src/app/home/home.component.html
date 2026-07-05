@@ -1,0 +1,17 @@
+<div class="container">
+  <h1 class="text-center mb-4">Image Carousel</h1>
+  <p class="text-center mb-5">Enjoy our collection of beautiful images in this carousel.</p>
+  @if (carouselData && carouselData.length > 0) {
+  <mdb-carousel [controls]="true" [animation]="'slide'" [indicators]="true">
+
+    @for (slide of carouselData; track slide.index) {
+    <mdb-carousel-item [interval]="3000">
+      <img [src]="slide.image" class="d-block w-100" alt="{{slide.caption}}">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>{{slide.caption}}</h5>
+        <p>{{slide.description}}</p>
+      </div>
+    </mdb-carousel-item>}
+  </mdb-carousel>
+  }
+</div>

@@ -1,0 +1,30 @@
+[
+  {
+    "index": 1,
+    "itemClose": "</mdb-carousel-item>",
+    "image": "assets/london/DSC_1506.jpg",
+    "caption": "Slide 1",
+    "description": "Description for Slide 1"
+  },
+  {
+    "index": 2,
+    "itemClose": "</mdb-carousel-item>",
+    "image": "assets/london/DSC_1507.jpg",
+    "caption": "Slide 2",
+    "description": "Description for Slide 2"
+  },
+  {
+    "index": 3,
+    "itemClose": "</mdb-carousel-item>",
+    "image": "assets/london/DSC_1509.jpg",
+    "caption": "Slide 3",
+    "description": "Description for Slide 3"
+  },
+  {
+    "index": 4,
+    "itemClose": "</mdb-carousel-item>",
+    "image": "assets/london/DSC_1563.webp",
+    "caption": "Slide 4",
+    "description": "Description for Slide 4"
+  }
+]
